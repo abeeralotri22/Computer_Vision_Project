@@ -1,0 +1,31 @@
+image,module,result,extra,ours_ms,opencv_ms
+example_1.png,homography DLT (4 points),max corner diff px,0.0,,
+example_1.png,homography RANSAC 30% outliers,max diff on inliers px (ours / OpenCV),0.189 / 0.202,,
+example_1.png,inverse warping bilinear,"mean |diff| 0.000, max 1",,49.9,0.2
+example_1.png,NCC vs TM_CCOEFF_NORMED,max |diff| on textured windows 5.18e-05 (all windows 9.0e-03),,53.5,5.2
+example_1.png,NCC vs SSD under lighting ramp,"best location (true 250,250)","NCC (250, 250) / SSD (72, 262)",,
+example_1.png,erosion,different pixels 0,,0.4,0.0
+example_1.png,dilation,different pixels 0,,0.3,0.0
+example_1.png,opening,different pixels 0,,0.5,0.1
+example_1.png,closing,different pixels 0,,0.5,0.1
+example_1.png,connected components,"count 142 vs 142, identical partition: True",,15.4,0.5
+example_2.jpg,homography DLT (4 points),max corner diff px,0.0,,
+example_2.jpg,homography RANSAC 30% outliers,max diff on inliers px (ours / OpenCV),0.366 / 0.422,,
+example_2.jpg,inverse warping bilinear,"mean |diff| 0.000, max 1",,46.5,0.2
+example_2.jpg,NCC vs TM_CCOEFF_NORMED,max |diff| on textured windows 4.26e-05 (all windows 1.4e-04),,51.1,4.7
+example_2.jpg,NCC vs SSD under lighting ramp,"best location (true 250,250)","NCC (250, 250) / SSD (486, 529)",,
+example_2.jpg,erosion,different pixels 0,,0.2,0.0
+example_2.jpg,dilation,different pixels 0,,0.2,0.0
+example_2.jpg,opening,different pixels 0,,0.5,0.1
+example_2.jpg,closing,different pixels 0,,0.4,0.1
+example_2.jpg,connected components,"count 302 vs 302, identical partition: True",,19.4,0.5
+synthetic_12,homography DLT (4 points),max corner diff px,0.0,,
+synthetic_12,homography RANSAC 30% outliers,max diff on inliers px (ours / OpenCV),0.239 / 0.236,,
+synthetic_12,inverse warping bilinear,"mean |diff| 0.000, max 1",,48.2,0.2
+synthetic_12,NCC vs TM_CCOEFF_NORMED,max |diff| on textured windows 3.41e-05 (all windows 6.3e-03),,50.4,4.8
+synthetic_12,NCC vs SSD under lighting ramp,"best location (true 250,250)","NCC (250, 250) / SSD (45, 35)",,
+synthetic_12,erosion,different pixels 0,,0.2,0.0
+synthetic_12,dilation,different pixels 0,,0.2,0.0
+synthetic_12,opening,different pixels 0,,0.5,0.1
+synthetic_12,closing,different pixels 0,,0.4,0.1
+synthetic_12,connected components,"count 165 vs 165, identical partition: True",,16.5,0.5

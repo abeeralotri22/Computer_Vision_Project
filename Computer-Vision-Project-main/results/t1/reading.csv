@@ -1,0 +1,21 @@
+case,filter,accuracy
+clean,none,1.0
+clean,gaussian,0.993
+clean,median,1.0
+clean,bilateral,1.0
+gaussian_noise,none,no grid
+gaussian_noise,gaussian,0.993
+gaussian_noise,median,1.0
+gaussian_noise,bilateral,0.993
+salt_pepper,none,0.986
+salt_pepper,gaussian,no grid
+salt_pepper,median,1.0
+salt_pepper,bilateral,0.979
+motion_blur_15,none,0.812
+motion_blur_15,gaussian,0.875
+motion_blur_15,median,0.84
+motion_blur_15,bilateral,0.903
+uneven_light+noise,none,no grid
+uneven_light+noise,gaussian,1.0
+uneven_light+noise,median,1.0
+uneven_light+noise,bilateral,1.0

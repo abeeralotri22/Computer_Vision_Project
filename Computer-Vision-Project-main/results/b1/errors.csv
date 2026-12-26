@@ -1,0 +1,577 @@
+grid,cell_px,row,col,true,pred,cause
+10x10,56,0,0,ش,ث,different body family
+10x10,56,0,3,ث,ن,dots lost/merged
+10x10,56,0,7,ش,ط,different body family
+10x10,56,0,8,ص,ر,different body family
+10x10,56,2,2,ك,ل,different body family
+10x10,56,3,4,ق,ف,dots lost/merged
+10x10,56,5,5,ي,ف,different body family
+10x10,56,9,4,ث,ن,dots lost/merged
+10x10,46,0,7,ش,س,dots lost/merged
+10x10,46,2,2,ك,ل,different body family
+10x10,46,2,4,ث,ن,dots lost/merged
+10x10,46,3,9,ش,س,dots lost/merged
+10x10,46,4,1,ك,ل,different body family
+10x10,46,5,5,ي,ف,different body family
+10x10,46,6,4,ك,ل,different body family
+10x10,46,8,3,ث,ن,dots lost/merged
+10x10,46,8,5,ث,ن,dots lost/merged
+10x10,46,8,8,ق,ف,dots lost/merged
+10x10,46,9,1,ي,ف,different body family
+10x10,46,9,2,ل,ر,different body family
+10x10,46,9,4,ث,ن,dots lost/merged
+10x10,38,0,0,ش,س,dots lost/merged
+10x10,38,0,3,ث,ن,dots lost/merged
+10x10,38,0,7,ش,س,dots lost/merged
+10x10,38,0,9,ف,ب,different body family
+10x10,38,2,3,غ,ع,dots lost/merged
+10x10,38,2,4,ث,ن,dots lost/merged
+10x10,38,3,9,ش,س,dots lost/merged
+10x10,38,5,5,ي,ف,different body family
+10x10,38,8,3,ث,ن,dots lost/merged
+10x10,38,8,5,ث,ن,dots lost/merged
+10x10,38,8,9,ق,ف,dots lost/merged
+10x10,38,9,0,م,ص,different body family
+10x10,38,9,1,ي,ف,different body family
+10x10,38,9,4,ث,ن,dots lost/merged
+10x10,32,0,0,ش,س,dots lost/merged
+10x10,32,0,2,خ,ح,dots lost/merged
+10x10,32,0,3,ث,ن,dots lost/merged
+10x10,32,0,7,ش,س,dots lost/merged
+10x10,32,0,9,ف,ب,different body family
+10x10,32,1,0,ن,ب,dots lost/merged
+10x10,32,2,2,ك,ل,different body family
+10x10,32,2,3,غ,ع,dots lost/merged
+10x10,32,2,4,ث,ن,dots lost/merged
+10x10,32,3,4,ق,د,different body family
+10x10,32,3,9,ش,ص,different body family
+10x10,32,5,5,ي,ف,different body family
+10x10,32,7,0,ن,ب,dots lost/merged
+10x10,32,8,3,ث,ن,dots lost/merged
+10x10,32,8,4,ق,ف,dots lost/merged
+10x10,32,8,5,ث,ن,dots lost/merged
+10x10,32,8,8,ق,ف,dots lost/merged
+10x10,32,8,9,ق,د,different body family
+10x10,32,9,0,م,ص,different body family
+10x10,32,9,1,ي,ف,different body family
+10x10,32,9,4,ث,ن,dots lost/merged
+10x10,27,0,0,ش,س,dots lost/merged
+10x10,27,0,2,خ,ح,dots lost/merged
+10x10,27,0,3,ث,ن,dots lost/merged
+10x10,27,0,7,ش,ص,different body family
+10x10,27,0,9,ف,ب,different body family
+10x10,27,1,0,ن,ب,dots lost/merged
+10x10,27,1,1,ن,ت,dots lost/merged
+10x10,27,1,5,ض,ص,dots lost/merged
+10x10,27,1,8,ذ,ا,different body family
+10x10,27,2,2,ك,ل,different body family
+10x10,27,2,3,غ,ع,dots lost/merged
+10x10,27,2,4,ث,ن,dots lost/merged
+10x10,27,3,4,ق,د,different body family
+10x10,27,3,7,ظ,ط,dots lost/merged
+10x10,27,3,9,ش,ص,different body family
+10x10,27,4,3,خ,ع,different body family
+10x10,27,5,1,ظ,ط,dots lost/merged
+10x10,27,5,4,ض,ص,dots lost/merged
+10x10,27,5,5,ي,ف,different body family
+10x10,27,6,4,ك,ل,different body family
+10x10,27,6,8,ض,ص,dots lost/merged
+10x10,27,7,0,ن,ب,dots lost/merged
+10x10,27,8,3,ث,ن,dots lost/merged
+10x10,27,8,4,ق,د,different body family
+10x10,27,8,5,ث,ن,dots lost/merged
+10x10,27,8,8,ق,د,different body family
+10x10,27,8,9,ق,د,different body family
+10x10,27,9,0,م,ب,different body family
+10x10,27,9,1,ي,ف,different body family
+10x10,27,9,4,ث,ن,dots lost/merged
+10x10,27,9,7,ز,ر,dots lost/merged
+10x10,27,9,9,ل,ب,different body family
+10x10,23,0,0,ش,ب,different body family
+10x10,23,0,2,خ,ع,different body family
+10x10,23,0,3,ث,ت,dots lost/merged
+10x10,23,0,7,ش,ص,different body family
+10x10,23,0,9,ف,ب,different body family
+10x10,23,1,0,ن,ب,dots lost/merged
+10x10,23,1,4,ل,ر,different body family
+10x10,23,1,5,ض,ص,dots lost/merged
+10x10,23,1,8,ذ,ا,different body family
+10x10,23,2,2,ك,ر,different body family
+10x10,23,2,3,غ,ه,different body family
+10x10,23,2,4,ث,ن,dots lost/merged
+10x10,23,2,5,ز,د,different body family
+10x10,23,3,2,س,ص,different body family
+10x10,23,3,4,ق,د,different body family
+10x10,23,3,5,ع,ه,different body family
+10x10,23,3,6,س,ص,different body family
+10x10,23,3,7,ظ,ط,dots lost/merged
+10x10,23,3,9,ش,ص,different body family
+10x10,23,4,1,ك,ل,different body family
+10x10,23,4,2,ل,ر,different body family
+10x10,23,4,3,خ,ع,different body family
+10x10,23,5,1,ظ,ط,dots lost/merged
+10x10,23,5,2,د,و,different body family
+10x10,23,5,4,ض,ص,dots lost/merged
+10x10,23,5,5,ي,ف,different body family
+10x10,23,6,4,ك,ل,different body family
+10x10,23,7,0,ن,ب,dots lost/merged
+10x10,23,8,2,ع,ه,different body family
+10x10,23,8,3,ث,ن,dots lost/merged
+10x10,23,8,4,ق,د,different body family
+10x10,23,8,5,ث,ن,dots lost/merged
+10x10,23,8,6,ح,ع,different body family
+10x10,23,8,8,ق,د,different body family
+10x10,23,8,9,ق,د,different body family
+10x10,23,9,0,م,ص,different body family
+10x10,23,9,1,ي,ف,different body family
+10x10,23,9,2,ل,ر,different body family
+10x10,23,9,4,ث,ن,dots lost/merged
+10x10,23,9,7,ز,ر,dots lost/merged
+10x10,23,9,9,ل,ف,different body family
+10x10,19,0,0,ش,ب,different body family
+10x10,19,0,2,خ,ع,different body family
+10x10,19,0,3,ث,ن,dots lost/merged
+10x10,19,0,7,ش,ف,different body family
+10x10,19,0,9,ف,ب,different body family
+10x10,19,1,0,ن,ب,dots lost/merged
+10x10,19,1,1,ن,ه,different body family
+10x10,19,1,4,ل,ر,different body family
+10x10,19,1,5,ض,ص,dots lost/merged
+10x10,19,1,8,ذ,ا,different body family
+10x10,19,2,1,د,ه,different body family
+10x10,19,2,2,ك,د,different body family
+10x10,19,2,3,غ,ه,different body family
+10x10,19,2,4,ث,ه,different body family
+10x10,19,2,5,ز,د,different body family
+10x10,19,3,2,س,ص,different body family
+10x10,19,3,4,ق,د,different body family
+10x10,19,3,5,ع,ه,different body family
+10x10,19,3,6,س,ص,different body family
+10x10,19,3,7,ظ,ط,dots lost/merged
+10x10,19,3,9,ش,ف,different body family
+10x10,19,4,1,ك,د,different body family
+10x10,19,4,2,ل,ر,different body family
+10x10,19,4,3,خ,ه,different body family
+10x10,19,4,7,ن,ه,different body family
+10x10,19,5,1,ظ,ط,dots lost/merged
+10x10,19,5,2,د,و,different body family
+10x10,19,5,3,ن,ب,dots lost/merged
+10x10,19,5,4,ض,ص,dots lost/merged
+10x10,19,5,5,ي,ف,different body family
+10x10,19,5,6,ح,ع,different body family
+10x10,19,5,8,ع,ه,different body family
+10x10,19,5,9,د,و,different body family
+10x10,19,6,0,س,ص,different body family
+10x10,19,6,1,د,ه,different body family
+10x10,19,6,4,ك,د,different body family
+10x10,19,6,5,د,و,different body family
+10x10,19,6,6,ر,د,different body family
+10x10,19,6,7,ن,ه,different body family
+10x10,19,6,8,ض,ص,dots lost/merged
+10x10,19,7,0,ن,ب,dots lost/merged
+10x10,19,7,2,ر,د,different body family
+10x10,19,7,3,ح,ع,different body family
+10x10,19,8,0,ح,ع,different body family
+10x10,19,8,2,ع,ه,different body family
+10x10,19,8,3,ث,ه,different body family
+10x10,19,8,4,ق,د,different body family
+10x10,19,8,5,ث,ه,different body family
+10x10,19,8,6,ح,ع,different body family
+10x10,19,8,7,س,ص,different body family
+10x10,19,8,8,ق,د,different body family
+10x10,19,8,9,ق,د,different body family
+10x10,19,9,0,م,ب,different body family
+10x10,19,9,1,ي,ف,different body family
+10x10,19,9,2,ل,ر,different body family
+10x10,19,9,3,ر,ب,different body family
+10x10,19,9,4,ث,ب,dots lost/merged
+10x10,19,9,7,ز,د,different body family
+12x12,46,0,0,ب,س,different body family
+12x12,46,0,2,ك,ل,different body family
+12x12,46,0,6,ش,س,dots lost/merged
+12x12,46,1,5,ك,ل,different body family
+12x12,46,1,7,ي,ف,different body family
+12x12,46,2,1,ش,س,dots lost/merged
+12x12,46,3,10,ك,ل,different body family
+12x12,46,4,5,ي,ف,different body family
+12x12,46,6,6,ي,ف,different body family
+12x12,46,6,11,ش,س,dots lost/merged
+12x12,46,8,5,ث,ن,dots lost/merged
+12x12,46,9,9,ك,ل,different body family
+12x12,46,11,0,ل,ص,different body family
+12x12,46,11,11,ر,ك,different body family
+12x12,38,0,0,ب,س,different body family
+12x12,38,0,2,ك,ل,different body family
+12x12,38,0,6,ش,س,dots lost/merged
+12x12,38,0,9,ي,ف,different body family
+12x12,38,1,5,ك,ل,different body family
+12x12,38,1,7,ي,ف,different body family
+12x12,38,2,1,ش,س,dots lost/merged
+12x12,38,3,10,ك,ل,different body family
+12x12,38,4,5,ي,ف,different body family
+12x12,38,4,8,ك,ل,different body family
+12x12,38,6,2,غ,ع,dots lost/merged
+12x12,38,6,6,ي,ف,different body family
+12x12,38,6,11,ش,س,dots lost/merged
+12x12,38,8,3,ك,ل,different body family
+12x12,38,8,5,ث,ن,dots lost/merged
+12x12,38,8,11,غ,ع,dots lost/merged
+12x12,38,9,9,ك,ل,different body family
+12x12,38,11,0,ل,ص,different body family
+12x12,38,11,11,ر,ك,different body family
+12x12,32,0,0,ب,س,different body family
+12x12,32,0,1,غ,ع,dots lost/merged
+12x12,32,0,2,ك,ل,different body family
+12x12,32,0,6,ش,س,dots lost/merged
+12x12,32,0,9,ي,ف,different body family
+12x12,32,0,10,ظ,ط,dots lost/merged
+12x12,32,1,5,ك,ل,different body family
+12x12,32,1,7,ي,ف,different body family
+12x12,32,1,11,ض,ص,dots lost/merged
+12x12,32,2,1,ش,س,dots lost/merged
+12x12,32,4,0,ج,ح,dots lost/merged
+12x12,32,4,5,ي,ف,different body family
+12x12,32,5,11,ق,ف,dots lost/merged
+12x12,32,6,2,غ,ع,dots lost/merged
+12x12,32,6,6,ي,ف,different body family
+12x12,32,6,11,ش,ص,different body family
+12x12,32,7,3,ق,ف,dots lost/merged
+12x12,32,7,10,ظ,ط,dots lost/merged
+12x12,32,7,11,ظ,ط,dots lost/merged
+12x12,32,8,3,ك,ل,different body family
+12x12,32,8,5,ث,ن,dots lost/merged
+12x12,32,8,11,غ,ع,dots lost/merged
+12x12,32,9,6,ض,ص,dots lost/merged
+12x12,32,11,0,ل,ب,different body family
+12x12,32,11,2,ظ,ط,dots lost/merged
+12x12,32,11,4,ظ,ط,dots lost/merged
+12x12,32,11,7,ق,د,different body family
+12x12,32,11,11,ر,ك,different body family
+12x12,27,0,0,ب,س,different body family
+12x12,27,0,1,غ,ع,dots lost/merged
+12x12,27,0,2,ك,ل,different body family
+12x12,27,0,5,ق,ف,dots lost/merged
+12x12,27,0,6,ش,ص,different body family
+12x12,27,0,9,ي,ف,different body family
+12x12,27,0,10,ظ,ط,dots lost/merged
+12x12,27,1,1,ض,ص,dots lost/merged
+12x12,27,1,2,ظ,ط,dots lost/merged
+12x12,27,1,3,ذ,ا,different body family
+12x12,27,1,5,ك,ل,different body family
+12x12,27,1,7,ي,ف,different body family
+12x12,27,1,10,س,ص,different body family
+12x12,27,1,11,ض,ص,dots lost/merged
+12x12,27,2,0,ز,ر,dots lost/merged
+12x12,27,2,1,ش,ص,different body family
+12x12,27,2,4,ظ,ط,dots lost/merged
+12x12,27,3,10,ك,ل,different body family
+12x12,27,4,0,ج,ح,dots lost/merged
+12x12,27,4,2,ظ,ط,dots lost/merged
+12x12,27,4,3,ظ,ط,dots lost/merged
+12x12,27,4,5,ي,ف,different body family
+12x12,27,4,7,ظ,ط,dots lost/merged
+12x12,27,4,8,ك,ل,different body family
+12x12,27,4,10,س,ص,different body family
+12x12,27,5,7,ظ,ط,dots lost/merged
+12x12,27,5,11,ق,د,different body family
+12x12,27,6,2,غ,ع,dots lost/merged
+12x12,27,6,6,ي,ف,different body family
+12x12,27,6,8,ض,ص,dots lost/merged
+12x12,27,6,11,ش,ص,different body family
+12x12,27,7,2,ض,ص,dots lost/merged
+12x12,27,7,3,ق,د,different body family
+12x12,27,7,4,ظ,ط,dots lost/merged
+12x12,27,7,8,ذ,و,different body family
+12x12,27,7,10,ظ,ط,dots lost/merged
+12x12,27,7,11,ظ,ط,dots lost/merged
+12x12,27,8,3,ك,ل,different body family
+12x12,27,8,4,ض,ص,dots lost/merged
+12x12,27,8,5,ث,ن,dots lost/merged
+12x12,27,8,11,غ,ع,dots lost/merged
+12x12,27,9,6,ض,ص,dots lost/merged
+12x12,27,9,8,ظ,ط,dots lost/merged
+12x12,27,9,9,ك,ل,different body family
+12x12,27,9,11,ز,ر,dots lost/merged
+12x12,27,11,0,ل,ب,different body family
+12x12,27,11,2,ظ,ط,dots lost/merged
+12x12,27,11,4,ظ,ط,dots lost/merged
+12x12,27,11,5,ظ,ط,dots lost/merged
+12x12,27,11,7,ق,د,different body family
+12x12,27,11,9,غ,ع,dots lost/merged
+12x12,27,11,11,ر,ك,different body family
+12x12,23,0,0,ب,س,different body family
+12x12,23,0,1,غ,ع,dots lost/merged
+12x12,23,0,2,ك,ل,different body family
+12x12,23,0,5,ق,د,different body family
+12x12,23,0,6,ش,ض,different body family
+12x12,23,0,9,ي,ف,different body family
+12x12,23,0,10,ظ,ط,dots lost/merged
+12x12,23,1,1,ض,ص,dots lost/merged
+12x12,23,1,2,ظ,ط,dots lost/merged
+12x12,23,1,3,ذ,ا,different body family
+12x12,23,1,5,ك,ر,different body family
+12x12,23,1,6,ح,ع,different body family
+12x12,23,1,7,ي,ف,different body family
+12x12,23,1,10,س,ص,different body family
+12x12,23,1,11,ض,ص,dots lost/merged
+12x12,23,2,0,ز,ر,dots lost/merged
+12x12,23,2,1,ش,س,dots lost/merged
+12x12,23,2,4,ظ,ط,dots lost/merged
+12x12,23,2,7,ح,ع,different body family
+12x12,23,2,8,ع,ه,different body family
+12x12,23,3,4,ح,ع,different body family
+12x12,23,3,6,س,ص,different body family
+12x12,23,3,7,ز,د,different body family
+12x12,23,3,8,ح,ع,different body family
+12x12,23,3,9,ح,ع,different body family
+12x12,23,3,10,ك,ل,different body family
+12x12,23,4,0,ج,ح,dots lost/merged
+12x12,23,4,2,ظ,ط,dots lost/merged
+12x12,23,4,3,ظ,ط,dots lost/merged
+12x12,23,4,4,س,ص,different body family
+12x12,23,4,5,ي,ف,different body family
+12x12,23,4,7,ظ,ط,dots lost/merged
+12x12,23,4,8,ك,ل,different body family
+12x12,23,4,9,ع,ه,different body family
+12x12,23,4,10,س,ص,different body family
+12x12,23,5,1,ض,ص,dots lost/merged
+12x12,23,5,7,ظ,ط,dots lost/merged
+12x12,23,5,9,ن,ت,dots lost/merged
+12x12,23,5,10,ل,ر,different body family
+12x12,23,5,11,ق,د,different body family
+12x12,23,6,0,س,ص,different body family
+12x12,23,6,2,غ,ع,dots lost/merged
+12x12,23,6,3,س,ص,different body family
+12x12,23,6,4,س,ص,different body family
+12x12,23,6,6,ي,ف,different body family
+12x12,23,6,10,ن,ت,dots lost/merged
+12x12,23,6,11,ش,ص,different body family
+12x12,23,7,0,ل,ر,different body family
+12x12,23,7,2,ض,ص,dots lost/merged
+12x12,23,7,3,ق,د,different body family
+12x12,23,7,4,ظ,ط,dots lost/merged
+12x12,23,7,6,ل,ر,different body family
+12x12,23,7,8,ذ,ا,different body family
+12x12,23,7,10,ظ,ط,dots lost/merged
+12x12,23,7,11,ظ,ط,dots lost/merged
+12x12,23,8,2,س,ص,different body family
+12x12,23,8,3,ك,ل,different body family
+12x12,23,8,4,ض,ص,dots lost/merged
+12x12,23,8,5,ث,ن,dots lost/merged
+12x12,23,8,8,ض,ص,dots lost/merged
+12x12,23,8,10,س,ص,different body family
+12x12,23,8,11,غ,ه,different body family
+12x12,23,9,1,ع,ه,different body family
+12x12,23,9,3,س,ص,different body family
+12x12,23,9,6,ض,ص,dots lost/merged
+12x12,23,9,8,ظ,ط,dots lost/merged
+12x12,23,9,9,ك,ل,different body family
+12x12,23,9,11,ز,ر,dots lost/merged
+12x12,23,10,1,ل,ر,different body family
+12x12,23,10,3,ح,ع,different body family
+12x12,23,10,5,ذ,ا,different body family
+12x12,23,11,0,ل,ب,different body family
+12x12,23,11,2,ظ,ط,dots lost/merged
+12x12,23,11,4,ظ,ط,dots lost/merged
+12x12,23,11,5,ظ,ط,dots lost/merged
+12x12,23,11,7,ق,د,different body family
+12x12,23,11,9,غ,ه,different body family
+12x12,23,11,11,ر,ك,different body family
+12x12,19,0,0,ب,م,different body family
+12x12,19,0,1,غ,ه,different body family
+12x12,19,0,2,ك,ل,different body family
+12x12,19,0,3,ح,ع,different body family
+12x12,19,0,5,ق,د,different body family
+12x12,19,0,6,ش,ض,different body family
+12x12,19,0,9,ي,ف,different body family
+12x12,19,0,10,ظ,ط,dots lost/merged
+12x12,19,1,1,ض,ص,dots lost/merged
+12x12,19,1,2,ظ,ط,dots lost/merged
+12x12,19,1,3,ذ,و,different body family
+12x12,19,1,5,ك,د,different body family
+12x12,19,1,6,ح,ع,different body family
+12x12,19,1,7,ي,ه,different body family
+12x12,19,1,10,س,ص,different body family
+12x12,19,1,11,ض,ص,dots lost/merged
+12x12,19,2,0,ز,ر,dots lost/merged
+12x12,19,2,1,ش,ص,different body family
+12x12,19,2,3,ر,د,different body family
+12x12,19,2,4,ظ,ط,dots lost/merged
+12x12,19,2,7,ح,ع,different body family
+12x12,19,2,8,ع,ه,different body family
+12x12,19,2,9,ر,د,different body family
+12x12,19,2,11,ح,ع,different body family
+12x12,19,3,0,د,و,different body family
+12x12,19,3,4,ح,ع,different body family
+12x12,19,3,6,س,ص,different body family
+12x12,19,3,7,ز,د,different body family
+12x12,19,3,8,ح,ع,different body family
+12x12,19,3,9,ح,ع,different body family
+12x12,19,3,10,ك,د,different body family
+12x12,19,4,0,ج,ع,different body family
+12x12,19,4,2,ظ,ط,dots lost/merged
+12x12,19,4,3,ظ,ط,dots lost/merged
+12x12,19,4,4,س,ص,different body family
+12x12,19,4,5,ي,ف,different body family
+12x12,19,4,7,ظ,ط,dots lost/merged
+12x12,19,4,8,ك,د,different body family
+12x12,19,4,9,ع,ه,different body family
+12x12,19,4,10,س,ص,different body family
+12x12,19,5,0,ح,ع,different body family
+12x12,19,5,1,ض,ص,dots lost/merged
+12x12,19,5,5,ر,د,different body family
+12x12,19,5,7,ظ,ط,dots lost/merged
+12x12,19,5,8,ن,ت,dots lost/merged
+12x12,19,5,10,ل,د,different body family
+12x12,19,5,11,ق,د,different body family
+12x12,19,6,0,س,ص,different body family
+12x12,19,6,2,غ,ه,different body family
+12x12,19,6,3,س,ص,different body family
+12x12,19,6,4,س,ص,different body family
+12x12,19,6,6,ي,ف,different body family
+12x12,19,6,8,ض,ص,dots lost/merged
+12x12,19,6,9,ح,ع,different body family
+12x12,19,6,10,ن,ه,different body family
+12x12,19,6,11,ش,ض,different body family
+12x12,19,7,0,ل,ر,different body family
+12x12,19,7,2,ض,ص,dots lost/merged
+12x12,19,7,3,ق,د,different body family
+12x12,19,7,4,ظ,ط,dots lost/merged
+12x12,19,7,5,د,و,different body family
+12x12,19,7,8,ذ,ا,different body family
+12x12,19,7,10,ظ,ط,dots lost/merged
+12x12,19,7,11,ظ,ط,dots lost/merged
+12x12,19,8,2,س,ص,different body family
+12x12,19,8,3,ك,د,different body family
+12x12,19,8,4,ض,ص,dots lost/merged
+12x12,19,8,5,ث,ه,different body family
+12x12,19,8,6,ح,ع,different body family
+12x12,19,8,8,ض,ص,dots lost/merged
+12x12,19,8,9,ن,ه,different body family
+12x12,19,8,10,س,ص,different body family
+12x12,19,8,11,غ,ه,different body family
+12x12,19,9,1,ع,ه,different body family
+12x12,19,9,2,ر,د,different body family
+12x12,19,9,3,س,ص,different body family
+12x12,19,9,6,ض,ص,dots lost/merged
+12x12,19,9,8,ظ,ط,dots lost/merged
+12x12,19,9,9,ك,د,different body family
+12x12,19,9,10,د,و,different body family
+12x12,19,9,11,ز,د,different body family
+12x12,19,10,1,ل,ر,different body family
+12x12,19,10,3,ح,ع,different body family
+12x12,19,10,5,ذ,ا,different body family
+12x12,19,10,6,ن,ه,different body family
+12x12,19,10,9,ر,د,different body family
+12x12,19,10,10,ر,ب,different body family
+12x12,19,11,0,ل,ب,different body family
+12x12,19,11,2,ظ,ط,dots lost/merged
+12x12,19,11,4,ظ,ط,dots lost/merged
+12x12,19,11,5,ظ,ط,dots lost/merged
+12x12,19,11,7,ق,د,different body family
+12x12,19,11,9,غ,ع,dots lost/merged
+12x12,19,11,11,ر,ك,different body family
+12x12,16,0,0,ب,م,different body family
+12x12,16,0,1,غ,ا,different body family
+12x12,16,0,2,ك,د,different body family
+12x12,16,0,3,ح,م,different body family
+12x12,16,0,5,ق,ب,different body family
+12x12,16,0,6,ش,ف,different body family
+12x12,16,0,9,ي,ه,different body family
+12x12,16,0,10,ظ,ط,dots lost/merged
+12x12,16,1,1,ض,ص,dots lost/merged
+12x12,16,1,2,ظ,ط,dots lost/merged
+12x12,16,1,3,ذ,و,different body family
+12x12,16,1,5,ك,د,different body family
+12x12,16,1,6,ح,ه,different body family
+12x12,16,1,7,ي,ه,different body family
+12x12,16,1,8,ا,و,different body family
+12x12,16,1,10,س,ص,different body family
+12x12,16,1,11,ض,ص,dots lost/merged
+12x12,16,2,0,ز,ر,dots lost/merged
+12x12,16,2,1,ش,ف,different body family
+12x12,16,2,3,ر,ت,different body family
+12x12,16,2,4,ظ,ط,dots lost/merged
+12x12,16,2,6,ا,و,different body family
+12x12,16,2,7,ح,ع,different body family
+12x12,16,2,9,ر,ه,different body family
+12x12,16,2,11,ح,م,different body family
+12x12,16,3,0,د,و,different body family
+12x12,16,3,1,د,و,different body family
+12x12,16,3,3,ا,و,different body family
+12x12,16,3,4,ح,ع,different body family
+12x12,16,3,6,س,ص,different body family
+12x12,16,3,7,ز,د,different body family
+12x12,16,3,8,ح,ع,different body family
+12x12,16,3,9,ح,ه,different body family
+12x12,16,3,10,ك,د,different body family
+12x12,16,4,0,ج,ع,different body family
+12x12,16,4,2,ظ,ط,dots lost/merged
+12x12,16,4,3,ظ,ط,dots lost/merged
+12x12,16,4,4,س,ص,different body family
+12x12,16,4,5,ي,ه,different body family
+12x12,16,4,7,ظ,ط,dots lost/merged
+12x12,16,4,8,ك,د,different body family
+12x12,16,4,9,ع,ه,different body family
+12x12,16,4,10,س,ص,different body family
+12x12,16,4,11,ر,د,different body family
+12x12,16,5,0,ح,م,different body family
+12x12,16,5,1,ض,ص,dots lost/merged
+12x12,16,5,5,ر,د,different body family
+12x12,16,5,7,ظ,ط,dots lost/merged
+12x12,16,5,8,ن,ه,different body family
+12x12,16,5,9,ن,ف,different body family
+12x12,16,5,10,ل,د,different body family
+12x12,16,5,11,ق,ب,different body family
+12x12,16,6,0,س,ص,different body family
+12x12,16,6,2,غ,ه,different body family
+12x12,16,6,3,س,ص,different body family
+12x12,16,6,4,س,ص,different body family
+12x12,16,6,5,ا,و,different body family
+12x12,16,6,6,ي,ه,different body family
+12x12,16,6,7,و,ه,different body family
+12x12,16,6,8,ض,ص,dots lost/merged
+12x12,16,6,9,ح,ع,different body family
+12x12,16,6,10,ن,ه,different body family
+12x12,16,6,11,ش,ص,different body family
+12x12,16,7,0,ل,ر,different body family
+12x12,16,7,2,ض,ص,dots lost/merged
+12x12,16,7,3,ق,ب,different body family
+12x12,16,7,4,ظ,ط,dots lost/merged
+12x12,16,7,5,د,و,different body family
+12x12,16,7,6,ل,د,different body family
+12x12,16,7,8,ذ,ا,different body family
+12x12,16,7,10,ظ,ط,dots lost/merged
+12x12,16,7,11,ظ,ط,dots lost/merged
+12x12,16,8,0,و,ه,different body family
+12x12,16,8,2,س,ص,different body family
+12x12,16,8,3,ك,ب,different body family
+12x12,16,8,4,ض,ص,dots lost/merged
+12x12,16,8,5,ث,ف,different body family
+12x12,16,8,6,ح,ه,different body family
+12x12,16,8,8,ض,ص,dots lost/merged
+12x12,16,8,9,ن,ه,different body family
+12x12,16,8,10,س,ص,different body family
+12x12,16,8,11,غ,ا,different body family
+12x12,16,9,1,ع,ه,different body family
+12x12,16,9,2,ر,ق,different body family
+12x12,16,9,3,س,ص,different body family
+12x12,16,9,6,ض,ص,dots lost/merged
+12x12,16,9,8,ظ,ط,dots lost/merged
+12x12,16,9,9,ك,د,different body family
+12x12,16,9,11,ز,ر,dots lost/merged
+12x12,16,10,1,ل,د,different body family
+12x12,16,10,3,ح,ع,different body family
+12x12,16,10,5,ذ,ا,different body family
+12x12,16,10,6,ن,ه,different body family
+12x12,16,10,9,ر,ب,different body family
+12x12,16,10,10,ر,ص,different body family
+12x12,16,11,0,ل,ب,different body family
+12x12,16,11,1,و,ه,different body family
+12x12,16,11,2,ظ,ط,dots lost/merged
+12x12,16,11,3,ع,ه,different body family
+12x12,16,11,4,ظ,ط,dots lost/merged
+12x12,16,11,5,ظ,ط,dots lost/merged
+12x12,16,11,7,ق,د,different body family
+12x12,16,11,9,غ,ا,different body family
+12x12,16,11,11,ر,ك,different body family

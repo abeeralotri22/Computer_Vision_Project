@@ -1,0 +1,41 @@
+filter,image,accuracy,words_found,filter_ms
+none,snap_1798218157024023600.png,0.59,2,0.0
+none,snap_1798218159243678800.png,no grid,,
+none,snap_1798218166016212300.png,no grid,,
+none,snap_1798218173700852300.png,no grid,,
+none,snap_1798218199862648300.png,0.944,8,0.0
+none,snap_1798218205118013800.png,no grid,,
+none,snap_1798218219254517200.png,no grid,,
+none,snap_1798218224485254700.png,no grid,,
+none,snap_1798218262424757600.png,no grid,,
+none,snap_1798218269650882900.png,0.951,7,0.0
+gaussian,snap_1798218157024023600.png,0.618,2,0.1
+gaussian,snap_1798218159243678800.png,no grid,,
+gaussian,snap_1798218166016212300.png,no grid,,
+gaussian,snap_1798218173700852300.png,0.896,8,0.13
+gaussian,snap_1798218199862648300.png,0.931,7,0.06
+gaussian,snap_1798218205118013800.png,no grid,,
+gaussian,snap_1798218219254517200.png,0.958,8,0.1
+gaussian,snap_1798218224485254700.png,no grid,,
+gaussian,snap_1798218262424757600.png,no grid,,
+gaussian,snap_1798218269650882900.png,0.958,8,0.14
+median,snap_1798218157024023600.png,no grid,,
+median,snap_1798218159243678800.png,no grid,,
+median,snap_1798218166016212300.png,no grid,,
+median,snap_1798218173700852300.png,no grid,,
+median,snap_1798218199862648300.png,no grid,,
+median,snap_1798218205118013800.png,no grid,,
+median,snap_1798218219254517200.png,no grid,,
+median,snap_1798218224485254700.png,no grid,,
+median,snap_1798218262424757600.png,0.972,8,0.12
+median,snap_1798218269650882900.png,0.958,8,0.22
+bilateral,snap_1798218157024023600.png,no grid,,
+bilateral,snap_1798218159243678800.png,0.903,8,3.0
+bilateral,snap_1798218166016212300.png,no grid,,
+bilateral,snap_1798218173700852300.png,no grid,,
+bilateral,snap_1798218199862648300.png,0.938,8,2.68
+bilateral,snap_1798218205118013800.png,no grid,,
+bilateral,snap_1798218219254517200.png,0.958,8,2.79
+bilateral,snap_1798218224485254700.png,no grid,,
+bilateral,snap_1798218262424757600.png,0.958,8,2.65
+bilateral,snap_1798218269650882900.png,0.958,8,2.57
